@@ -1,0 +1,45 @@
+.divContainer {
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 1px solid black;
+    padding: 10px;
+    width: 400px;
+    background-color: rgb(195, 195, 146);
+    border-radius: 5px;
+}
+
+.button {
+    width: max-content;
+    color: beige;
+    background-color: rgb(109, 62, 154);
+    border-radius: 5px;
+    padding: 5px 10px;
+}
+
+.mensaje {
+    text-align: center;
+}
+
+.containerButtons {
+    display: flex;
+    justify-content: space-around;
+}
+
+#eliminar {
+    margin-left: 10px;
+}
+
+#disponible {
+    margin-left: 10px;
+}
+
+#containerButtonDelete {
+    display: inline;
+}
